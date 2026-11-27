@@ -1,7 +1,7 @@
 [project]
 name = "cadastros_domiciliares_e_individuais_acs"
 version = "0.2.0"
-requires-python = ">=3.11,<4.0"
+requires-python = ">=3.11,<3.14"
 dependencies = [
     "fastapi==0.143.0",
     "uvicorn[standard]==0.54.0",
